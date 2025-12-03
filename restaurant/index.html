@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Baie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kaisei+HarunoUmi:wght@500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/fedb25c7c1.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <section class="header">
+      <nav>
+        <a href="index.html"><img src="images/logo.svg" alt="La Baie" /></a>
+        <div class="nav-bar" id="navLinks">
+          <i class="fa fa-close" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="">Menu</a></li>
+            <li><a href="">Access & Hours</a></li>
+            <li><a href="">Catering</a></li>
+            <li><a href="">Reservation</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+
+      <div class="text-area">
+        <h1>Experience Authentic French</h1>
+        <p>
+          ニースの葡萄畑から生まれた本格的なフレンチ料理。<br />フランスのワイン，文化，家具の味わいはいかがでしょうか。
+        </p>
+        <a href="" class="hero-btn">メニューを見る</a>
+      </div>
+    </section>
+
+    <!-- menu -->
+
+    <section class="menu">
+      <div class="menu-top">
+        <h1>La Carte</h1>
+        <p>季節の限定メニュー</p>
+      </div>
+      <div class="grid-menu">
+        <div class="row">
+          <h3>Hors D'oeuvres</h3>
+          <ul>
+            <li>Escargots A La Bourguignonne</li>
+            <li>Cervelle De Canut</li>
+            <li>Tarte Flambée</li>
+          </ul>
+        </div>
+        <div class="row">
+          <h3>Le Plat Principal</h3>
+          <ul>
+            <li>Salmon En Papillote</li>
+            <li>Boeuf Bourguignon</li>
+            <li>Coq Au Vin</li>
+          </ul>
+        </div>
+        <div class="row">
+          <h3>D'accord</h3>
+          <ul>
+            <li>Soufflé</li>
+            <li>Tarte Tatin</li>
+            <li>Mille-feuille</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="food-pic-grid">
+      <img src="images/food1.jpg" alt="Sample photo" />
+      <img src="images/food2.jpg" alt="Sample photo" />
+      <img src="images/food3.jpg" alt="Sample photo" />
+      <img src="images/food4.jpg" alt="Sample photo" />
+      <img src="images/food5.jpg" alt="Sample photo" />
+      <img src="images/food6.jpg" alt="Sample photo" />
+      <img src="images/food7.jpg" alt="Sample photo" />
+      <img src="images/food8.jpg" alt="Sample photo" />
+      <img src="images/food9.jpg" alt="Sample photo" />
+    </section>
+
+    <section class="chefs-word">
+      <div class="chef-img"><img src="images/chef.jpg" alt="chef" /></div>
+      <div class="chef-text">
+        <h1>シェフより</h1>
+        <p>
+          なかなか文章考えられないようたいでございまして，<br />
+          プレイスホールダーとして入れさしてあげます
+        </p>
+      </div>
+    </section>
+    <script>
+      const navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
